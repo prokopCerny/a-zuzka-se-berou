@@ -3033,8 +3033,8 @@ input, select, textarea {
 
 			.mobile-ending {
 				display: block;
-				width: 90%;
-				margin: -8em auto 0;
+				width: 90vw;
+				margin: -7em auto 0;
 			}
 
 			#footer footer {
