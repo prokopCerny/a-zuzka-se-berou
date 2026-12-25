@@ -154,19 +154,14 @@
 			// Create bg and append it to body.
 				$bg = $('<div class="main-bg" id="' + $this.attr('id') + '-bg"></div>')
 					.css('background-image', (
-						'url("assets/css/images/overlay.png"), url("' + $primaryImg.attr('src') + '")'
+						'url("' + $primaryImg.attr('src') + '")'
 					))
 					.appendTo($body);
 
 			// Scrollex.
 				$this.scrollex({
 					mode: 'middle',
-					delay: 200,
-					top: '-10vh',
-					bottom: '-10vh',
-					init: function() { $bg.removeClass('active'); },
-					enter: function() { $bg.addClass('active'); },
-					leave: function() { $bg.removeClass('active'); }
+					scroll: function(progress) { $bg.toggleClass('active', progress >= 0); }
 				});
 
 		});
