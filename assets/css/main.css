@@ -120,7 +120,7 @@ input, select, textarea {
 		}
 
 	body, input, select, textarea {
-		color: #6f7577;
+		color: #0b456f;
 		font-family: "Raleway", "Helvetica", sans-serif;
 		font-size: 15pt;
 		font-weight: 400;
@@ -133,18 +133,18 @@ input, select, textarea {
 		-ms-transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		border-bottom: dotted 1px;
-		color: #8cd1a8;
+		color: #46a3d0;
 		text-decoration: none;
 	}
 
 		a:hover {
 			border-bottom-color: transparent !important;
-			color: #8cd1a8 !important;
+			color: #46a3d0 !important;
 			text-decoration: none;
 		}
 
 	strong, b {
-		color: #61686b;
+		color: #46a3d0;
 		font-weight: 700;
 	}
 
@@ -157,12 +157,11 @@ input, select, textarea {
 	}
 
 	h1, h2, h3, h4, h5, h6 {
-		color: #61686b;
+		color: #0b456f;
 		font-weight: 800;
 		letter-spacing: 0.075em;
 		line-height: 1em;
 		margin: 0 0 1em 0;
-		text-transform: uppercase;
 	}
 
 		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
@@ -2661,10 +2660,10 @@ input, select, textarea {
 		input[type="button"].primary,
 		button.primary,
 		.button.primary {
-			background-color: #8cd1a8;
+			background-color: #46a3d0;
 			border: 0;
 			box-shadow: none;
-			color: #ffffff !important;
+			color: #f8fbfd !important;
 		}
 
 			input[type="submit"].primary:hover,
@@ -2672,7 +2671,7 @@ input, select, textarea {
 			input[type="button"].primary:hover,
 			button.primary:hover,
 			.button.primary:hover {
-				background-color: #9ed8b6;
+				background-color: #5ab2dc;
 			}
 
 			input[type="submit"].primary:active,
@@ -2680,7 +2679,7 @@ input, select, textarea {
 			input[type="button"].primary:active,
 			button.primary:active,
 			.button.primary:active {
-				background-color: #7aca9a;
+				background-color: #3591be;
 			}
 
 			input[type="submit"].primary.icon:before,
@@ -2742,7 +2741,7 @@ input, select, textarea {
 
 		.main .container {
 			padding: 5em 2.5em 8em 2.5em ;
-			background: rgba(255, 255, 255, 0.95);
+			background: rgba(255, 255, 255, 0.85);
 			box-shadow: inset 0 1px 0 0 #dddddd;
 		}
 
@@ -2861,6 +2860,27 @@ input, select, textarea {
 				min-width: 12em;
 			}
 
+	.mobile-ending {
+		display: none;
+	}
+
+	.gift-row {
+		display: flex;
+		align-items: center;
+		gap: 1.5em;
+	}
+
+		.gift-row p {
+			flex: 1;
+			margin-bottom: 0;
+		}
+
+		.gift-row img {
+			width: 7.5em;
+			max-width: 30%;
+			flex: 0 0 auto;
+		}
+
 /* Footer */
 
 	#footer {
@@ -2872,7 +2892,7 @@ input, select, textarea {
 
 		#footer .container {
 			padding: 5em 2.5em 3em 2.5em ;
-			background: rgba(255, 255, 255, 0.95);
+			background: rgba(255, 255, 255, 0.85);
 			box-shadow: inset 0 1px 0 0 #dddddd;
 		}
 
@@ -3010,6 +3030,16 @@ input, select, textarea {
 			}
 
 		/* Header */
+
+			.mobile-ending {
+				display: block;
+				width: 90%;
+				margin: -8em auto 0;
+			}
+
+			#footer footer {
+				visibility: hidden;
+			}
 
 				#header header {
 					padding-bottom: 0;
