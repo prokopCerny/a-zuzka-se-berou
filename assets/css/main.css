@@ -3021,6 +3021,15 @@ input, select, textarea {
 				padding: 3em 1.5em 1em 1.5em ;
 			}
 
+				.main .button {
+					height: auto;
+					min-height: 3em;
+					line-height: 1.5;
+					white-space: normal;
+					padding-top: 0.75em;
+					padding-bottom: 0.75em;
+				}
+
 				.main .container .image.primary:first-child {
 					margin: -1.5em 0 2.5em 0;
 				}
